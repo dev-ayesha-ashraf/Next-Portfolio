@@ -1,0 +1,8 @@
+1. Basic Styling and UI from picto https://www.figma.com/design/F80POz9ruAPN2RhsnZUOmm/Picto---Personal-Portfolio-Free-Template--Community---Community-?node-id=2-5&p=f&t=RDYpVqWdkFNzN0Zg-0
+
+https://www.figma.com/community/file/1170206889562959306
+
+
+2. CMS
+3.for portfolio section the design would be like https://mulan-rafiki-web-clone.vercel.app/#portfolio
+sections of portfolio will be frontend full stack stack wise and many more.
